@@ -1,9 +1,64 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= Lk1bN12dNym6Hn4vDthzpjyHCa0GRpKaLrsU5rnEVQQsZ3axilMnBaeLN7H4hZen084I1W6CAZzkEwNC+E/lAw==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= O4YhBHUlReeLzKVfQVyKUonYkEnR9bCxerUwiKOtSxWyf9hisw6nEJZLFvqZQbxLQPUae1NaLamu6zitz26dDg==
 {
   "name": "OxyTalon extensions",
-  "serial": 1,
-  "created_ms": 1798045741144,
-  "expires_ms": 1805821741144,
-  "publishers": [],
-  "extensions": []
+  "serial": 2,
+  "created_ms": 1798049516027,
+  "expires_ms": 1805825516027,
+  "publishers": [
+    {
+      "name": "Jurgen Kobierczynski",
+      "key": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I="
+    }
+  ],
+  "extensions": [
+    {
+      "id": "jwt",
+      "name": "JWT workbench",
+      "description": "Decode, edit and re-issue JSON Web Tokens: HS256 re-sign and alg:none forge.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/jwt/0.1.0",
+          "component": "jwt.wasm",
+          "manifest_sha256": "c7fb6c01245e3689b8a34605cf45fb3863d39c7732a4c8fac976151af10f6a92",
+          "sha256": "23840c4346e8161e9c0bea931a1024376b0ff3c0cf70b675f5ee8e349cc270e0",
+          "size": 83508,
+          "permissions": [],
+          "provides": [
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798049516027
+        }
+      ]
+    },
+    {
+      "id": "payloads",
+      "name": "Payload library",
+      "description": "Built-in XSS/SQLi/traversal payload sets for the fuzzer, plus a custom list you build up, kept in the project.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "path": "extensions/payloads/0.2.0",
+          "component": "payloads.wasm",
+          "manifest_sha256": "1241fe9c0d06ccb18c78872f408b34f187b0a083bc95327b8d76ae798da6f0dd",
+          "sha256": "f9d6a6bf3dcab3fbdac135ab77fbb275a29e0d19f998eb6c3f82bb90fb9e2d31",
+          "size": 75862,
+          "permissions": [
+            "storage"
+          ],
+          "provides": [
+            "command",
+            "payload-generator",
+            "ui"
+          ],
+          "released_ms": 1798049516027
+        }
+      ]
+    }
+  ]
 }
