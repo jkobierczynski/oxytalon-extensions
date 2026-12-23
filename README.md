@@ -10,7 +10,7 @@ In the desktop app: **Marketplace > Registries**. Or on the command line:
 oxytalon ext registry add public https://raw.githubusercontent.com/jkobierczynski/oxytalon-extensions/main --key ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI=
 ```
 
-The key of this registry is `REGISTRY_KEY`. Compare it with the one in
+The key of this registry is `ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI=`. Compare it with the one in
 OxyTalon's own documentation before you accept it.
 
 ## What being listed means
