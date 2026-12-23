@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= O4YhBHUlReeLzKVfQVyKUonYkEnR9bCxerUwiKOtSxWyf9hisw6nEJZLFvqZQbxLQPUae1NaLamu6zitz26dDg==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= bpxHCVXWRNG3X0pM/y3fOyoUnYa6R6MoUK9pQyfL28oarSaWW+jEJ8n/BD2GYu5ej07yWnZvV2G6oDi+SRTXAw==
 {
   "name": "OxyTalon extensions",
-  "serial": 2,
-  "created_ms": 1798049516027,
-  "expires_ms": 1805825516027,
+  "serial": 3,
+  "created_ms": 1798055859007,
+  "expires_ms": 1805831859007,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -11,6 +11,32 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= O4YhBH
     }
   ],
   "extensions": [
+    {
+      "id": "csrf-poc",
+      "name": "CSRF PoC generator",
+      "description": "Builds the HTML proof-of-concept for a captured request: an auto-posting form, or a fetch PoC for JSON and other requests a form cannot send. Warns about SameSite, anti-CSRF tokens and CORS.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "exploitation",
+        "manual-tools"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/csrf-poc/0.1.0",
+          "component": "csrf-poc.wasm",
+          "manifest_sha256": "9181269d0492ca4d062e2ec68546491d396049e0b830dd885d1854daded4d2b1",
+          "sha256": "07239ba62346a1d79aef303144cefbc08f63477d4d67fbdaef2645ad4b21ff5d",
+          "size": 100270,
+          "permissions": [],
+          "provides": [
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798055859007
+        }
+      ]
+    },
     {
       "id": "jwt",
       "name": "JWT workbench",
