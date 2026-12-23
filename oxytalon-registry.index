@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= bpxHCVXWRNG3X0pM/y3fOyoUnYa6R6MoUK9pQyfL28oarSaWW+jEJ8n/BD2GYu5ej07yWnZvV2G6oDi+SRTXAw==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= XS1NuCW8PRheE8AwTxaRcfjV0+1k+x/9VbIxSNvzLuXmr0/2zip38xoNhAk8nAAyA7EdwJ1y/us/vNwKVcAVAA==
 {
   "name": "OxyTalon extensions",
-  "serial": 3,
-  "created_ms": 1798055859007,
-  "expires_ms": 1805831859007,
+  "serial": 4,
+  "created_ms": 1798067980636,
+  "expires_ms": 1805843980636,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -83,6 +83,32 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= bpxHCV
             "ui"
           ],
           "released_ms": 1798049516027
+        }
+      ]
+    },
+    {
+      "id": "session-cookie",
+      "name": "Session cookie workbench",
+      "description": "Decode Flask, Django and Rails signed session cookies, crack a weak signing secret from a wordlist, and re-sign a modified session — like the JWT workbench, for framework cookies.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "manual-tools",
+        "exploitation"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/session-cookie/0.1.0",
+          "component": "session-cookie.wasm",
+          "manifest_sha256": "76d113da1e5d8d31d01732dbcd18591dcdd49234969342eefd30304dab5f5766",
+          "sha256": "f6f33e8ce0397042e790c1ca58a05eabc159ef4578e398e923d3f76ba07d47d9",
+          "size": 121066,
+          "permissions": [],
+          "provides": [
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798067980636
         }
       ]
     }
