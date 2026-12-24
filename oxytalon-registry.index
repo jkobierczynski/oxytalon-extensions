@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= hhPvVtuUR+/mI6FWTIquSm1qiZpoMka2Sk0B6OcVRWm300eYIHnbJX0Kuc0mrOydUyV3UHwlApQzyLQiEwJ6DQ==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= ZqWotGXixOFISg7hxu6JLIdOsE75yq0UWUcHa0rkkCJ6IkHUlQkgZDFpMs5ixggDaopsqysbBrmEUmV2A2DGBQ==
 {
   "name": "OxyTalon extensions",
-  "serial": 5,
-  "created_ms": 1798074516910,
-  "expires_ms": 1805850516910,
+  "serial": 6,
+  "created_ms": 1798074945181,
+  "expires_ms": 1805850945181,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -57,6 +57,33 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= hhPvVt
             "ui"
           ],
           "released_ms": 1798049516027
+        }
+      ]
+    },
+    {
+      "id": "minimizer",
+      "name": "Request minimizer",
+      "description": "Sends a request again without its headers, cookies and parameters, to find the ones the response needs, and gives back the shortest request that still works. For reports, and before fuzzing.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "manual-tools"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/minimizer/0.1.0",
+          "component": "minimizer.wasm",
+          "manifest_sha256": "0ccdfc95f629ddfd1f7c7326e23886be111c2dd850cc2234eef5e8285ce1795a",
+          "sha256": "6700abf918f57edbe8d8be66332bcba8f45ff36b838f8e830638a23e5429fbdf",
+          "size": 122617,
+          "permissions": [
+            "http-send"
+          ],
+          "provides": [
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798074945181
         }
       ]
     },
