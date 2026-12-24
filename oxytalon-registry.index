@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= ZqWotGXixOFISg7hxu6JLIdOsE75yq0UWUcHa0rkkCJ6IkHUlQkgZDFpMs5ixggDaopsqysbBrmEUmV2A2DGBQ==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= UtQZIpw4mgkn6G735CcvGx84tW7hk50mJLznYyJGehw/JtN+CtyuzQzqePzseWNRrgzaz85IKkBMjBaffRCnCQ==
 {
   "name": "OxyTalon extensions",
-  "serial": 6,
-  "created_ms": 1798074945181,
-  "expires_ms": 1805850945181,
+  "serial": 7,
+  "created_ms": 1798098225123,
+  "expires_ms": 1805874225123,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -166,6 +166,35 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= ZqWotG
             "ui"
           ],
           "released_ms": 1798067980636
+        }
+      ]
+    },
+    {
+      "id": "wsdl",
+      "name": "WSDL request builder",
+      "description": "Loads a WSDL with the documents it imports, lists its SOAP operations and writes a ready request for each, with example values that fit the schema. SOAP 1.1 and 1.2, document and rpc style.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "manual-tools",
+        "recon"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/wsdl/0.1.0",
+          "component": "wsdl.wasm",
+          "manifest_sha256": "6f1abb00e26dcd6a94ae8e631be4ed4279abf13aed582464d004043cafb22f43",
+          "sha256": "ca39d35a553c82cd82236081f88226edd91d245aaa579c5525cb4a81a64e6100",
+          "size": 228236,
+          "permissions": [
+            "storage",
+            "http-send"
+          ],
+          "provides": [
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798098225123
         }
       ]
     }
