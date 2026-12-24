@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= eFoczUKeIwURXBsE5lt/dK/cJWBlSeqcuScX0nWgkuiahhAnqndRYjfHJhUik/I9tyTTs7zd/Kxp1WWgV3yPDg==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= 2C/rdqvxC/I4V4iBbLGkn2fi8pW5XrbB7YM/HlavzmhSxXju2EHs12y75Hk/nSqhc0xJ874uKZRt/Er6TJq7Cw==
 {
   "name": "OxyTalon extensions",
-  "serial": 9,
-  "created_ms": 1798108790055,
-  "expires_ms": 1805884790055,
+  "serial": 10,
+  "created_ms": 1798115055547,
+  "expires_ms": 1805891055547,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -60,6 +60,34 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= eFoczU
             "ui"
           ],
           "released_ms": 1798102442494
+        }
+      ]
+    },
+    {
+      "id": "csp-auditor",
+      "name": "CSP auditor",
+      "description": "Grades a response's Content-Security-Policy, security headers and cookies the way a browser reads them, finds ways around the policy, and writes stricter headers to start from. Sends nothing.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "scanner"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/csp-auditor/0.1.0",
+          "component": "csp-auditor.wasm",
+          "manifest_sha256": "b389e772c1d72225dadc9de8c76f62114d3c9dcd36650f2badf7ba5a0e5cae07",
+          "sha256": "0b6c3cbd7a01c75275cc9e698d24e271b298c245aa3727e34288c7284dfbf713",
+          "size": 178323,
+          "permissions": [
+            "storage"
+          ],
+          "provides": [
+            "passive-check",
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798115055547
         }
       ]
     },
