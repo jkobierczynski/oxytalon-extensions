@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= XS1NuCW8PRheE8AwTxaRcfjV0+1k+x/9VbIxSNvzLuXmr0/2zip38xoNhAk8nAAyA7EdwJ1y/us/vNwKVcAVAA==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= hhPvVtuUR+/mI6FWTIquSm1qiZpoMka2Sk0B6OcVRWm300eYIHnbJX0Kuc0mrOydUyV3UHwlApQzyLQiEwJ6DQ==
 {
   "name": "OxyTalon extensions",
-  "serial": 4,
-  "created_ms": 1798067980636,
-  "expires_ms": 1805843980636,
+  "serial": 5,
+  "created_ms": 1798074516910,
+  "expires_ms": 1805850516910,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -57,6 +57,36 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= XS1NuC
             "ui"
           ],
           "released_ms": 1798049516027
+        }
+      ]
+    },
+    {
+      "id": "modern-stack",
+      "name": "Modern stack checks",
+      "description": "Finds Supabase (PostgREST) and Firebase endpoints in traffic and probes which tables and paths are publicly readable, and lists Next.js Server Actions. Every probe goes through the scope-checked connector.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "scanner",
+        "recon"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/modern-stack/0.1.0",
+          "component": "modern-stack.wasm",
+          "manifest_sha256": "e5171791e407b44bdce22030ed4f90fcfc62260d5ad6bde12f93c55dc5c11ca9",
+          "sha256": "f4ebb0f5d87f9e15c0709febb7ec88dd8aae5a0da6ce5cb66394ff2cbe59470b",
+          "size": 116354,
+          "permissions": [
+            "storage",
+            "http-send"
+          ],
+          "provides": [
+            "passive-check",
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798074516910
         }
       ]
     },
