@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= kTJstoKy8p8cmLL+wTyO3ItDXT/NzOndK3v7yDFRVavYs3cZcbTJQ/UDp0K+kWPgJDxL6ATfdEYcRquf/CljDg==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= eFoczUKeIwURXBsE5lt/dK/cJWBlSeqcuScX0nWgkuiahhAnqndRYjfHJhUik/I9tyTTs7zd/Kxp1WWgV3yPDg==
 {
   "name": "OxyTalon extensions",
-  "serial": 8,
-  "created_ms": 1798102442494,
-  "expires_ms": 1805878442494,
+  "serial": 9,
+  "created_ms": 1798108790055,
+  "expires_ms": 1805884790055,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -11,6 +11,33 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= kTJsto
     }
   ],
   "extensions": [
+    {
+      "id": "bypass403",
+      "name": "403 bypasser",
+      "description": "Re-sends a request that was answered with 401 or 403 using small variations of the path, a few request headers and the method, and reports which variation made the server answer differently. A quick check of whether a path is really protected or only hidden behind a front-end rule.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "manual-tools"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/bypass403/0.1.0",
+          "component": "bypass403.wasm",
+          "manifest_sha256": "aa3f9549b3e4123fa3f236dfc80b6b37006bfd1c6e2e786c3ac9a6938b7d1050",
+          "sha256": "983c3c1bf3f45a3fdceed72abd5d68c59f0dcf064ad9368026891ec8348c71d8",
+          "size": 107811,
+          "permissions": [
+            "http-send"
+          ],
+          "provides": [
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798108790055
+        }
+      ]
+    },
     {
       "id": "content-type",
       "name": "Content-type converter",
