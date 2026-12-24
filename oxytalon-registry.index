@@ -1,9 +1,9 @@
-oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= UtQZIpw4mgkn6G735CcvGx84tW7hk50mJLznYyJGehw/JtN+CtyuzQzqePzseWNRrgzaz85IKkBMjBaffRCnCQ==
+oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= kTJstoKy8p8cmLL+wTyO3ItDXT/NzOndK3v7yDFRVavYs3cZcbTJQ/UDp0K+kWPgJDxL6ATfdEYcRquf/CljDg==
 {
   "name": "OxyTalon extensions",
-  "serial": 7,
-  "created_ms": 1798098225123,
-  "expires_ms": 1805874225123,
+  "serial": 8,
+  "created_ms": 1798102442494,
+  "expires_ms": 1805878442494,
   "publishers": [
     {
       "name": "Jurgen Kobierczynski",
@@ -11,6 +11,31 @@ oxytalon-registry-v1 ed25519:akaTcgTZAz0spANHD7++vzN1hw4SOkAjW2TneZ3ILXI= UtQZIp
     }
   ],
   "extensions": [
+    {
+      "id": "content-type",
+      "name": "Content-type converter",
+      "description": "Writes a request's body in another format (JSON, XML, form, multipart, plain text) with the headers to match, to test whether an endpoint also reads a format it was not meant to.",
+      "publisher": "ed25519:a+sHY9WGIWH5lHVo27kjmeCT4LHGi03s7xsDCG7DM9I=",
+      "categories": [
+        "manual-tools"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "path": "extensions/content-type/0.1.0",
+          "component": "content-type.wasm",
+          "manifest_sha256": "179a1d39e9464f4eac533858ef0726c1c149f15cb30d17b5ea35ddc89480be9d",
+          "sha256": "7a787d0de134bdf6f7b80d2557a78214cabe3e5e3ab33fe4c51a57ea18d45636",
+          "size": 147238,
+          "permissions": [],
+          "provides": [
+            "command",
+            "ui"
+          ],
+          "released_ms": 1798102442494
+        }
+      ]
+    },
     {
       "id": "csrf-poc",
       "name": "CSRF PoC generator",
